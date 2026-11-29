@@ -35,7 +35,8 @@ grep "Failed password" auth.log
 ```bash
 grep -c "Failed password" auth.log
 ```
-<img width="1354" height="67" alt="image" src="https://github.com/user-attachments/assets/f1b71137-5738-4eda-b7e8-2a9bfcb88389" />
+<img width="282" height="35" alt="image" src="https://github.com/user-attachments/assets/621ec280-acb4-49f4-9fb1-6b89c4cb5551" />
+
 
 
 ### Extract usernames, IP addresses and timestamps
