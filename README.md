@@ -34,6 +34,7 @@ grep "Failed password" auth.log
 ```bash
 grep -c "Failed password" auth.log
 ```
+<img width="1582" height="451" alt="image" src="https://github.com/user-attachments/assets/cb7fe7fc-b095-45bf-b020-d3a56c6bd245" />
 
 ### Extract usernames, IP addresses and timestamps
 ```bash
@@ -58,6 +59,8 @@ grep "Failed password" auth.log | awk '{
     print "----------------------"
 }'
 ```
+<img width="1581" height="620" alt="image" src="https://github.com/user-attachments/assets/43756e9b-744b-4268-b6cc-750aa2b60c45" />
+
 
 ## 6. Conclusion
 Successfully created a local DVWA environment using Docker and practiced basic Linux log analysis using grep and awk.
