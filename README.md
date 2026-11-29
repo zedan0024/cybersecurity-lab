@@ -29,6 +29,7 @@ cat auth.log
 ```bash
 grep "Failed password" auth.log
 ```
+<img width="1524" height="193" alt="image" src="https://github.com/user-attachments/assets/366529ba-c00b-4f01-92ab-414075bba299" />
 
 ### Count failed attempts
 ```bash
@@ -36,7 +37,6 @@ grep -c "Failed password" auth.log
 ```
 <img width="1354" height="67" alt="image" src="https://github.com/user-attachments/assets/f1b71137-5738-4eda-b7e8-2a9bfcb88389" />
 
-<img width="1582" height="451" alt="image" src="https://github.com/user-attachments/assets/cb7fe7fc-b095-45bf-b020-d3a56c6bd245" />
 
 ### Extract usernames, IP addresses and timestamps
 ```bash
